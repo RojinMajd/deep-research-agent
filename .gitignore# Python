@@ -1,0 +1,29 @@
+cache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Env files (DO NOT COMMIT SECRETS)
+.env
+.env.*
+
+# Outputs / runs
+outputs/
+*.log
+
+# OS files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+
+
+
+

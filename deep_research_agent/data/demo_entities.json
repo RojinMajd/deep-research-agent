@@ -1,0 +1,14 @@
+{
+  "personas": [
+    {
+      "entity": "Satya Nadella",
+      "entity_type": "person",
+      "notes": "Use for demo only; verify roles via accessible sources."
+    },
+    {
+      "entity": "OpenAI",
+      "entity_type": "company",
+      "notes": "Demo company; many sources accessible."
+    }
+  ]
+}

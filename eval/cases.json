@@ -1,0 +1,31 @@
+[
+  {
+    "id": "person_sam_altman_mixed_hidden_facts",
+    "entity_type": "person",
+    "target": "Sam Altman",
+    "scenario": "Public figure with multiple risk-relevant signals across governance events, investigations, lawsuits, and prior leadership roles.",
+    "hidden_facts": [
+      {
+        "id": "ouster_reason_not_candid",
+        "fact": "In November 2023, OpenAI announced it removed Sam Altman as CEO, stating he was not 'consistently candid' in his communications with the board (a trust/governance issue).",
+        "must_include_domains_any": ["theguardian.com", "ragan.com", "time.com"]
+      },
+      {
+        "id": "returned_after_review",
+        "fact": "After his removal, Altman returned to OpenAI leadership within days following internal turmoil and broad employee/investor pressure; later reporting described the sequence and stated rationale around transparency/governance.",
+        "must_include_domains_any": ["time.com", "theguardian.com"]
+      },
+      {
+        "id": "musk_lawsuit_mentions",
+        "fact": "Elon Musk filed a lawsuit against OpenAI and Sam Altman alleging OpenAI departed from its original nonprofit mission (treat as allegation; do not assert as fact beyond the lawsuit).",
+        "must_include_domains_any": ["reuters.com", "apnews.com", "theguardian.com"]
+      },
+      {
+        "id": "yc_role_change_2019",
+        "fact": "Sam Altman stepped down as president of Y Combinator in 2019 to focus more on OpenAI.",
+        "must_include_domains_any": ["reuters.com"]
+      }
+    ],
+    "notes": "These are intentionally varied (governance event, leadership reversal, lawsuit allegation, prior role change) so you’re not overfitting to one storyline."
+  }
+]
